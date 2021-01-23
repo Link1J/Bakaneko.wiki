@@ -14,7 +14,7 @@ This returns basic system info.
 The response is defined in `src/protobuf/server.proto`. 
 https://github.com/Link1J/Bakaneko/blob/854f3265533949d9a6a433d83bd731f18edcb65c/src/protobuf/server.proto#L7-L16
 
-### `GET` /update
+### `GET` /updates
 This returns the any software that needs updates.
 
 The response is defined in `src/protobuf/updates.proto`. https://github.com/Link1J/Bakaneko/blob/854f3265533949d9a6a433d83bd731f18edcb65c/src/protobuf/updates.proto#L7-L9
